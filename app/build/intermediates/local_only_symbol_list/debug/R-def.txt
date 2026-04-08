@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color background
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+color white
+id action_add
+id action_budget
+id action_stats
+id btnPickDate
+id btnSave
+id etAmount
+id etDescription
+id listViewExpenses
+id listViewStats
+id spinnerCategory
+id spinnerFilter
+id tvBudgetInfo
+id tvFormTitle
+id tvItemAmount
+id tvItemCategory
+id tvItemDate
+id tvItemDescription
+id tvMainTitle
+id tvSelectedDate
+id tvStatsCount
+id tvStatsTotal
+id tvTotal
+id viewCategoryColor
+layout activity_add_expense
+layout activity_main
+layout activity_stats
+layout item_expense
+menu menu_main
+string app_name
+style AppTheme
